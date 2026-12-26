@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/logo.jpg" alt="Quadrat logo" width="120" />
+<img src="docs/images/logo_1.png" alt="Quadrat logo" width="120" />
 
 
 # Qudurat · قدرات
