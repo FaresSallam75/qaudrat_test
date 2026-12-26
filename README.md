@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="docs/images/logo.jpg" alt="Quadrat logo" width="120" />
+
+
 # Qudurat · قدرات
 
 **An aptitude test practice app for students, teachers, and admins, built with Flutter and PHP.**
